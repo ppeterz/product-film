@@ -66,3 +66,7 @@ Generating clips and voices spends credits on **your own** accounts. Prices and 
 - `scripts/`: Node scripts for analysis, screenshots, audio and screen inserts, with no npm dependencies
 
 The worked examples come from real films made with the skill.
+
+## Licence
+
+[MIT](LICENSE)
